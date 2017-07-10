@@ -1,3 +1,3 @@
-This is my personal page to host blog posts and links to slides from research talks and teaching.
+This site hosts my open source code that is not specifically linked to a single project. I also use it to link to material from research talks.
 
 Talk on [_Influenza immunity and transmission in time, age and space_](https://docs.google.com/presentation/d/1V7Fj7LTyrvca7CH8w7Tu-khs8XOqaYXUeUQMuy11MvI/edit?usp=sharing) as part of the [Next Generation Informatics for Global Health: Disease Dynamics and Digital Epidemiology](https://ngi.med.hku.hk/)
