@@ -1,1 +1,0 @@
-I use this page to host links to slides from talks and teaching.
