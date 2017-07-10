@@ -1,3 +1,3 @@
-I use this page to post links to materials used in research and teaching talks.
+This is my personal page to host blog posts and links to slides from research talks and teaching.
 
 Talk on [_Influenza immunity and transmission in time, age and space_](https://docs.google.com/presentation/d/1V7Fj7LTyrvca7CH8w7Tu-khs8XOqaYXUeUQMuy11MvI/edit?usp=sharing) as part of the [Next Generation Informatics for Global Health: Disease Dynamics and Digital Epidemiology](https://ngi.med.hku.hk/)
