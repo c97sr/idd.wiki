@@ -1,4 +1,4 @@
-This site hosts my open source code that is not specifically linked to a single project as an R package.
+This repo hosts my open source code, as an R package, that is not specifically linked to a single project. Its intended to be installed using the install_github function in the [devtools package](https://cran.r-project.org/web/packages/devtools/index.html).
 
 I also use it to link to material from research talks.
 
